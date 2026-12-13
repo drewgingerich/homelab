@@ -1,6 +1,8 @@
 ---
 tags:
   - 'scope:personal-laptop'
+  - 'nixos'
+  - 'nixos-containers'
 ---
 
 I'm curious about NixOS containers.
