@@ -89,7 +89,7 @@
 
       assertions = [
         {
-          assertion = pkgs.stdenv.isLinux;
+          assertion = pkgs.stdenv.hostPlatform.isLinux;
           message = "Only works on Linux";
         }
       ];

@@ -4,6 +4,8 @@
     system = "x86_64-linux";
     specialArgs = { inherit inputs; };
     modules = [
+      ./configuration.nix
+
       # system
       inputs.nixos-hardware.nixosModules.framework-amd-ai-300-series
       inputs.home-manager.nixosModules.home-manager
@@ -12,13 +14,12 @@
       inputs.self.nixosModules.keyboard
       inputs.self.nixosModules.mouse
 
-      # CLI
+      # cli
       inputs.self.nixosModules.containers
       inputs.self.nixosModules.fish
 
       # apps
       inputs.self.nixosModules.steam
-      ./configuration.nix
     ];
   };
 }

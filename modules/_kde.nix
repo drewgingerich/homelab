@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   assertions = [{
-    assertion = pkgs.stdenv.isLinux;
+    assertion = pkgs.stdenv.hostPlatform.isLinux;
     message = "This module is only intended for Linux systems";
   }];
 

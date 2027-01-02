@@ -14,7 +14,7 @@
         database.enable = true;
         redis.enable = true;
         environment = {
-          DB_STORAGE_TYPE = "HDD";
+          DB_STORAGE_TYPE = "SSD";
         };
         settings = {
           "backup" = {
@@ -42,9 +42,5 @@
         RestartSteps = "4";
         RestartMaxDelaySec = "160";
       };
-
-      nixpkgs.config.permittedInsecurePackages = [
-        "immich-2.7.5"
-      ];
     };
 }
