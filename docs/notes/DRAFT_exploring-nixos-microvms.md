@@ -51,6 +51,22 @@ This apparently can get especially bad when running 10+ VMs.
 
 The declarative deployment workflow
 
+## Imperitive workflow
+
+## What I want
+
+- Evaluate VM separately from host?
+- Update and deploy VM separately from host
+- Share some directories between host and VM
+- Can I set up VM shared directories from host Nix config?
+- How do I line up user between VM and host?
+
+I don't like that shared directories are defined in the VM configuration.
+It doesn't feel like the VM should have a say in what what host directories get mounted.
+When using the declarative deployment or imperitive workflows,
+I don't know how to synchronize the shared directories using variables:
+there's no enforceable contract between the host and VM.
+
 
 ## Resources
 
