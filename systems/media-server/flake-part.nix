@@ -10,6 +10,9 @@
       inputs.self.nixosModules.nixConfig
       inputs.self.nixosModules.backup
       ./configuration.nix
+
+      # services
+      inputs.self.nixosModules.immich
     ];
   };
 }
